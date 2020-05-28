@@ -1,4 +1,4 @@
-Welcome to the Twitter-Sentiment-Analysis wiki!
+Literature Survey
 Most cited papers on twitter sentiment Analysis :
 •	B Liu, “Sentiment analysis and opinion mining “, Synthesis lectures on human language technologies, 2012 -(5329).
 •	Efthymios Kouloumpis, Theresa Wilson, Johanna Moore ,”Twitter Sentiment Analysis: The Good the Bad and the OMG!” – 
