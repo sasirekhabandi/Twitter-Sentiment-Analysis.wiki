@@ -20,6 +20,25 @@ Preslav Nakov - 43
 
 Discussion : 
 Out of the five papers mentioned above, the paper that is similar to my project is "Twitter sentiment classification using distant supervision ".
+I came to this conclusion by evaluating the title, abstract, and keywords of the five papers.
+
+Title review:
+* The keywords to look into title are Twitter, Sentiment Analysis.
+* Three papers will be selected : 
+   1. Twitter Sentiment Analysis: The Good the Bad and the OMG!.
+   2. Task 4: Sentiment Analysis in Twitter.
+   3. Twitter sentiment classification using distant supervision.
+
+Abstract review:
+
+* If we read the abstract for the first paper, it doesn't mention the models used and the abstract is too short and doesn't mention tweets.
+* The second paper also doesn't mention the methods and tweets and quite irrelevant to the topic.
+* The third paper clearly mentions the models employed in the paper and these models relate to my project and it mentions about emoticons in the tweets.
+
+
+
+
+
 Key Technologies : 
 **Classification **
 1. Naive Bayes 
